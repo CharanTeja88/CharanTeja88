@@ -1,74 +1,83 @@
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║                 GITHUB PROFILE README                       ║
-║                                                              ║
-║  Replace placeholder URLs, usernames, and image links        ║
-║  with your actual profile information.                       ║
-╚══════════════════════════════════════════════════════════════╝
--->
 
-<!-- ==================== RESPONSIVE BANNER ==================== -->
+<!-- =========================================================
+     CHARAN TEJA | PREMIUM CRICKET-THEMED GITHUB PROFILE
+     Theme: IPL Stadium | Neon Green | Black | Gold
+     ========================================================= -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=200&section=header&text=CHARAN%20TEJA&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=200&section=header&text=CHARAN%20TEJA&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=200&section=header&text=CHARAN%20TEJA&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Charan Teja GitHub banner"/>
-</picture>
+<!-- ===================== STADIUM HEADER ===================== -->
 
-<!-- ==================== INTRODUCTION ==================== -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071B12,40:123D26,100:39FF88&height=220&section=header&text=CHARAN%20TEJA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=THE%20CODE%20CRICKETER%20%7C%20QA%20AUTOMATION%20ENGINEER&descAlignY=58&descSize=16&animation=fadeIn" alt="Charan Teja Stadium Banner"/>
+</p>
 
-<h1 align="center">Hey there, I'm Charan Teja 👋</h1>
+<!-- ===================== PLAYER INTRO ===================== -->
+
+<h1 align="center">
+  🏏 HEY THERE, I'M CHARAN TEJA!
+</h1>
 
 <h3 align="center">
-  🚀 Software Testing Engineer | QA Automation Enthusiast | Java Developer
+  ⚡ Welcome to My Digital Cricket Stadium
 </h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Quality;Manual+%26+Automation+Testing;Java+%7C+Selenium+%7C+API+Testing;Learning%2C+Building+%26+Growing+Every+Day" alt="Typing SVG"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=39FF88&center=true&vCenter=true&width=750&lines=QA+Engineer+in+the+Making;Java+%7C+Selenium+%7C+API+Testing;Manual+Testing+%7C+Automation+Testing;Every+Bug+is+a+New+Challenge;Turning+Test+Cases+Into+Quality+Deliverables;Building+My+Career+One+Commit+at+a+Time" alt="Typing animation"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=CharanTeja88&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=CharanTeja88&style=for-the-badge&color=39FF88&label=STADIUM+VISITORS" alt="Profile Views"/>
   <a href="https://github.com/CharanTeja88?tab=followers">
-    <img src="https://img.shields.io/github/followers/CharanTeja88?label=FOLLOWERS&style=for-the-badge&color=EF93C4&labelColor=1A1B27" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/CharanTeja88?style=for-the-badge&color=123D26&labelColor=071B12&logo=github&label=TEAM+FOLLOWERS" alt="Followers"/>
   </a>
   <a href="https://github.com/CharanTeja88?tab=repositories">
-    <img src="https://img.shields.io/github/stars/CharanTeja88?label=STARS&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="Stars"/>
+    <img src="https://img.shields.io/github/stars/CharanTeja88?style=for-the-badge&color=FFD700&labelColor=071B12&logo=github&label=TOTAL+STARS" alt="Stars"/>
   </a>
 </p>
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
+<!-- ===================== PLAYER PROFILE ===================== -->
 
-<h2 align="center">💫 About Me</h2>
+<h2 align="center">🏟️ PLAYER PROFILE</h2>
 
 <table>
 <tr>
 <td width="65%" valign="middle">
 
-### Hello, I'm Charan Teja!
+### 👋 Introduction
 
-I'm an aspiring **Software Testing Engineer** passionate about building reliable, efficient, and high-quality software.
+Hello! I'm **Charan Teja**, an aspiring Software Testing Engineer passionate about software quality, automation, and technology.
 
-- 🔭 Currently working on QA automation projects.
-- 🌱 Learning Java, Selenium, API Testing and SQL.
-- 🧪 Interested in Manual Testing and Automation Testing.
-- 💻 Building practical projects to strengthen my technical skills.
-- 🎯 Focused on improving problem-solving and coding skills.
-- 🤝 Open to collaboration and learning opportunities.
-- 📍 Based in Bengaluru, India.
-- ⚡ Believe in continuous learning and consistent improvement.
+I enjoy identifying defects, understanding application behaviour, designing test scenarios, and automating repetitive testing activities.
 
-**My Goal:** To become a skilled QA Automation Engineer and contribute to delivering exceptional software quality.
+- 🧪 Specialization: Manual & Automation Testing
+- ☕ Programming: Java
+- 🤖 Automation: Selenium WebDriver
+- 🔗 API Testing: Postman
+- 🗄️ Database: SQL
+- 🛠️ Build Tool: Maven
+- 📍 Location: Bengaluru, India
+- 🎯 Career Goal: QA Automation Engineer
+
+**My Cricket Philosophy:**
+
+Like an all-rounder who contributes with both bat and ball, I believe a great QA engineer should contribute through both manual and automation testing.
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer working animation"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer coding animation"/>
+
+<br/><br/>
+
+<strong>PLAYER: CHARAN TEJA</strong>
+
+<em>RIGHT-HAND CODER</em>
+
+<em>QA ALL-ROUNDER</em>
+
+<em>TEAM: QUALITY ENGINEERING</em>
 
 </td>
 </tr>
@@ -76,215 +85,397 @@ I'm an aspiring **Software Testing Engineer** passionate about building reliable
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+<!-- ===================== PLAYER SCORECARD ===================== -->
 
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+<h2 align="center">📋 MY PLAYER SCORECARD</h2>
 
 <p align="center">
-  <b>Programming Languages</b>
+  <i>Every skill is a weapon. Every project is an innings.</i>
+</p>
+
+<table align="center" width="100%">
+<tr>
+<th align="center">🏏 CATEGORY</th>
+<th align="center">⚡ PLAYER STATS</th>
+</tr>
+<tr>
+<td align="center">Batting Style</td>
+<td align="center">Java Programming</td>
+</tr>
+<tr>
+<td align="center">Bowling Speciality</td>
+<td align="center">Selenium Automation</td>
+</tr>
+<tr>
+<td align="center">All-Rounder Skills</td>
+<td align="center">Manual & API Testing</td>
+</tr>
+<tr>
+<td align="center">Fielding</td>
+<td align="center">SQL & Defect Tracking</td>
+</tr>
+<tr>
+<td align="center">Match Strategy</td>
+<td align="center">TestNG & Maven</td>
+</tr>
+<tr>
+<td align="center">Home Ground</td>
+<td align="center">Bengaluru, India</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== TECH STACK ===================== -->
+
+<h2 align="center">🛠️ MY CRICKET KIT | TECH STACK</h2>
+
+<p align="center">
+  <b>🏏 Programming Languages</b>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css&theme=light" alt="Programming languages"/>
+  <img src="https://skillicons.dev/icons?i=java,html,css&theme=dark" alt="Programming Skills"/>
 </p>
 
 <p align="center">
-  <b>Testing & Automation</b>
+  <b>🎯 Testing & Automation</b>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=selenium,postman,maven&theme=light" alt="Testing tools"/>
+  <img src="https://skillicons.dev/icons?i=selenium,postman&theme=dark" alt="Testing Skills"/>
 </p>
 
 <p align="center">
-  <b>Database & Development Tools</b>
+  <b>🧰 Development & Database Tools</b>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,eclipse,vscode,idea&theme=light" alt="Development tools"/>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,maven,eclipse,idea,vscode&theme=dark" alt="Development Tools"/>
 </p>
 
 <p align="center">
-  <b>Additional Skills</b>
+  <b>🏆 Additional Skills</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Manual%20Testing-EF93C4?style=for-the-badge&logo=checkmarx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/API%20Testing-F8BBD0?style=for-the-badge&logo=postman&logoColor=black"/>
-  <img src="https://img.shields.io/badge/SQL-FF69B4?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TestNG-EF93C4?style=for-the-badge&logo=testng&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JDBC-F8BBD0?style=for-the-badge&logo=java&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Manual%20Testing-39FF88?style=for-the-badge&logo=checkmarx&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Automation%20Testing-123D26?style=for-the-badge&logo=selenium&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TestNG-39FF88?style=for-the-badge&logo=testng&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Maven-FFD700?style=for-the-badge&logo=apachemaven&logoColor=black"/>
+  <img src="https://img.shields.io/badge/API%20Testing-123D26?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-39FF88?style=for-the-badge&logo=mysql&logoColor=black"/>
 </p>
 
 ---
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
+<!-- ===================== PROJECTS ===================== -->
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">🏆 MATCH HIGHLIGHTS | FEATURED PROJECTS</h2>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CharanTeja88&show_icons=true&count_private=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub Statistics"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CharanTeja88&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
+  <i>My projects are my match performances. Check out my innings!</i>
 </p>
 
----
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<!-- ==================== GITHUB STREAK ==================== -->
-
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
+<h3 align="center">🏏 01. Amazon Selenium Automation</h3>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=CharanTeja88&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub Streak Statistics"/>
+  <img src="https://img.shields.io/badge/PROJECT-AUTOMATION-39FF88?style=flat-square"/>
 </p>
 
----
+**Technologies:**
+- Java
+- Selenium WebDriver
+- TestNG
+- Maven
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
-
-<h2 align="center">📈 Contribution Activity</h2>
+**Key Deliverables:**
+- Automated application login.
+- Product search and selection.
+- Add-to-cart functionality.
+- Cart and order workflows.
+- Orders and order tracking scenarios.
 
 <p align="center">
-  <a href="https://github.com/CharanTeja88">
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=CharanTeja88&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true&custom_title=Charan%20Teja's%20Contribution%20Graph" alt="GitHub Activity Graph"/>
+  <a href="https://github.com/CharanTeja88/Amazon-Selenium-Automation">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-123D26?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🔗 02. ShopperStack API Testing</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-API%20TESTING-39FF88?style=flat-square"/>
+</p>
+
+**Technologies:**
+- Postman
+- REST API
+- HTTP Methods
+- JSON
+
+**Key Deliverables:**
+- API endpoint testing.
+- Request and response validation.
+- Status code verification.
+- Functional API testing.
+- Positive and negative scenarios.
+
+<p align="center">
+  <a href="https://github.com/CharanTeja88/ShopperStack-API-Testing">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-123D26?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🐞 03. Crowd Beta Testing</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-BETA%20TESTING-39FF88?style=flat-square"/>
+</p>
+
+**Testing Exposure:**
+- Emalpha
+- Vzy 1
+- Exploratory Testing
+- Defect Identification
+
+**Key Activities:**
+- Real-world application testing.
+- Identifying functional issues.
+- Reproducing defects.
+- Reporting bugs with clear steps.
+- Evaluating application usability.
+
+<p align="center">
+  <a href="https://github.com/CharanTeja88/Crowd-Beta-Testing">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-123D26?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">📚 04. QA Automation Portfolio</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-LEARNING%20PORTFOLIO-39FF88?style=flat-square"/>
+</p>
+
+**Portfolio Areas:**
+- Java Programs
+- Selenium Automation
+- TestNG Framework
+- API Testing
+- SQL Practice
+- Manual Testing
+- Bug Reports
+
+**Objective:**
+
+Organize practical QA learning, testing exercises, and automation examples in one place.
+
+<p align="center">
+  <a href="https://github.com/CharanTeja88/QA-Automation-Portfolio">
+    <img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-123D26?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/CharanTeja88?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20MATCHES-39FF88?style=for-the-badge&logo=github&logoColor=black"/>
   </a>
 </p>
 
 ---
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+<!-- ===================== GITHUB STATISTICS ===================== -->
 
-<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
+<h2 align="center">📊 CAREER STATISTICS | GITHUB SCOREBOARD</h2>
+
+<p align="center">
+  <i>Every commit counts. Every contribution matters.</i>
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=CharanTeja88&show_icons=true&hide_border=true&bg_color=071B12&title_color=39FF88&icon_color=FFD700&text_color=FFFFFF&ring_color=39FF88" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CharanTeja88&layout=compact&hide_border=true&bg_color=071B12&title_color=39FF88&text_color=FFFFFF" alt="Top Languages"/>
+</p>
+
+---
+
+<!-- ===================== STREAK STATISTICS ===================== -->
+
+<h2 align="center">🔥 CONSECUTIVE MATCHES | CONTRIBUTION STREAK</h2>
+
+<p align="center">
+  <img width="85%" src="https://streak-stats.demolab.com?user=CharanTeja88&theme=dark&hide_border=true&background=071B12&ring=39FF88&fire=FFD700&currStreakLabel=39FF88&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=39FF88&dates=AAAAAA" alt="GitHub Contribution Streak"/>
+</p>
+
+---
+
+<!-- ===================== ACTIVITY GRAPH ===================== -->
+
+<h2 align="center">📈 LIVE MATCH TRACKER | CONTRIBUTION GRAPH</h2>
+
+<p align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=CharanTeja88&bg_color=071B12&color=FFFFFF&line=39FF88&point=FFD700&area=true&hide_border=true&custom_title=CHARAN%20TEJA%20%7C%20SEASON%20PERFORMANCE" alt="GitHub Activity Graph"/>
+</p>
+
+---
+
+<!-- ===================== CONTRIBUTION SNAKE ===================== -->
+
+<h2 align="center">🐍 THE CONTRIBUTION CHASE</h2>
+
+<p align="center">
+  <i>Keep pushing boundaries. Keep scoring commits!</i>
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharanTeja88/CharanTeja88/output/github-contribution-grid-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CharanTeja88/CharanTeja88/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/CharanTeja88/CharanTeja88/output/github-contribution-grid-snake.svg"/>
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/CharanTeja88/CharanTeja88/output/github-contribution-grid-snake.svg" width="100%"/>
   </picture>
 </p>
 
-<!--
-  CONTRIBUTION SNAKE GITHUB ACTION
+---
 
-  Create: .github/workflows/snake.yml
+<!-- ===================== UPCOMING FIXTURES ===================== -->
 
-  Add the following workflow:
+<h2 align="center">🎯 UPCOMING FIXTURES | LEARNING GOALS</h2>
 
-  name: Generate Contribution Snake
-
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      steps:
-        - name: Generate Snake
-          uses: Platane/snk@v3
-          with:
-            github_user_name: CharanTeja88
-            outputs: |
-              dist/github-contribution-grid-snake.svg
-              dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-        - name: Deploy Snake
-          uses: crazy-max/ghaction-github-pages@v3.1.0
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  IMPORTANT:
-  1. Create a repository named CharanTeja88.
-  2. Add this README.md to its main branch.
-  3. Create .github/workflows/snake.yml.
-  4. Add the workflow configuration above.
-  5. Enable GitHub Actions.
-  6. Run the workflow manually once.
-  7. Enable GitHub Pages if required for your repository setup.
--->
+<table align="center" width="90%">
+<tr>
+<th align="center">🏆 TARGET</th>
+<th align="center">📌 STATUS</th>
+</tr>
+<tr>
+<td>Advanced Java Programming</td>
+<td align="center">Continuous Learning</td>
+</tr>
+<tr>
+<td>Selenium Automation Framework</td>
+<td align="center">Practice & Improvement</td>
+</tr>
+<tr>
+<td>API Automation with REST Assured</td>
+<td align="center">Learning Goal</td>
+</tr>
+<tr>
+<td>SQL Query Optimization</td>
+<td align="center">Practice</td>
+</tr>
+<tr>
+<td>Jenkins & CI/CD Integration</td>
+<td align="center">Learning Goal</td>
+</tr>
+<tr>
+<td>Real-World QA Projects</td>
+<td align="center">Building Portfolio</td>
+</tr>
+</table>
 
 ---
 
-<!-- ==================== FEATURED PROJECTS ==================== -->
+<!-- ===================== CONNECT ===================== -->
 
-<h2 align="center">🚀 Featured Projects</h2>
+<h2 align="center">🤝 JOIN MY TEAM | CONNECT WITH ME</h2>
 
 <p align="center">
-  <a href="https://github.com/CharanTeja88">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=CharanTeja88&repo=QA-Automation-Portfolio&theme=transparent&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=0D1117" alt="QA Automation Portfolio"/>
-  </a>
+  <i>Let's connect, collaborate, learn, and build something amazing!</i>
 </p>
 
 <p align="center">
-  <a href="https://github.com/CharanTeja88?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-  </a>
-</p>
 
----
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 
-<!-- ==================== CONNECT WITH ME ==================== -->
+  <a href="https://x.com/YOUR_X_USERNAME">
+    <img src="https://img.shields.io/badge/TWITTER%20%2F%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+  </a>
 
-<h2 align="center">🌐 Let's Connect!</h2>
+  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
 
-<p align="center">
-  I'm always open to connecting with developers, testers, recruiters, and technology enthusiasts.
-</p>
+  <a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
+    <img src="https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+  </a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/CharanTeja88/">
-    <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.youtube.com/@YOUR_YOUTUBE_CHANNEL">
+    <img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
-  <a href="https://x.com/CharanTeja88">
-    <img src="https://img.shields.io/badge/X-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
+
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.instagram.com/CharanTeja88/">
-    <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://www.tiktok.com/@CharanTeja88">
-    <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-  <a href="https://www.youtube.com/@CharanTeja88">
-    <img src="https://img.shields.io/badge/YouTube-F8BBD0?style=for-the-badge&logo=youtube&logoColor=black" alt="YouTube"/>
-  </a>
-  <a href="mailto:charanteja@example.com">
-    <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+
 </p>
 
 ---
 
-<!-- ==================== PROFILE VISIT ==================== -->
+<!-- ===================== CRICKET PHILOSOPHY ===================== -->
 
-<h3 align="center">💗 Thanks for Visiting My Profile!</h3>
+<h2 align="center">💚 MY GAME. MY PASSION. MY JOURNEY.</h2>
 
 <p align="center">
-  <i>"Great software is built with great teamwork, continuous learning, and attention to detail."</i>
+  <img width="80%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071B12,100:123D26&height=130&section=header&text=NEVER%20GIVE%20UP&fontSize=35&fontColor=39FF88&fontAlignY=40&desc=Play%20every%20ball.%20Learn%20every%20day.&descSize=15&descColor=FFFFFF" alt="Cricket Motivation"/>
 </p>
 
 <p align="center">
-  ⭐ If you find my projects useful, consider giving them a star!
+  <b>Inspired by the all-rounder mindset of Ravindra Jadeja.</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/CharanTeja88?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Work-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<!-- ==================== PINK WAVING FOOTER ==================== -->
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer&animation=twinkling" alt="Pink waving footer"/>
+  <i>"Consistency wins matches. Discipline builds careers. Passion makes the difference."</i>
 </p>
 
 <p align="center">
-  <b>Made with 💗 by Charan Teja</b>
+  🏏 Keep Coding | 🧪 Keep Testing | 🚀 Keep Growing
 </p>
+
+<!-- ===================== FOOTER ===================== -->
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF88,50:123D26,100:071B12&height=150&section=footer&animation=twinkling" alt="Stadium Footer"/>
+</p>
+
+<h3 align="center">
+  🏆 THANKS FOR VISITING MY STADIUM!
+</h3>
+
+<p align="center">
+  <b>Made with 💚 by Charan Teja</b>
+</p>
+
+<!-- =========================================================
+     GITHUB ACTION: CONTRIBUTION SNAKE
+     =========================================================
+
+     Create this file in your PROFILE REPOSITORY:
+
+     .github/workflows/snake.yml
+
+     Copy the workflow below into that file.
+
+     ========================================================= -->
+
