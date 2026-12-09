@@ -1,4 +1,10 @@
-
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/CharanTeja88/CharanTeja88/main/assets/jadeja-background.png"
+    width="100%"
+    alt="Ravindra Jadeja Cricket Banner"
+  />
+</p>
 <!-- ==========================================================
      CHARAN TEJA | THE CODE CRICKETER
      PREMIUM IPL STADIUM GITHUB PROFILE
