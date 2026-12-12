@@ -28,6 +28,8 @@
 
 ---
 
+🌐 Live Portfolio: https://charanteja88.github.io/charan-teja.github.io/
+
 ## 👨‍💻 About Me
 
 I'm an aspiring **QA Automation Test Engineer** passionate about software quality, test automation, and finding defects before they reach end users.
