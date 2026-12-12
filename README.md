@@ -134,7 +134,7 @@ I'm an aspiring **QA Automation Test Engineer** passionate about software qualit
 
 ## 🌱 Currently Learning
 
-- Advanced Java Programming
+- Java Programming
 - Selenium WebDriver
 - TestNG Framework
 - Page Object Model (POM)
